@@ -1,0 +1,42 @@
+header {
+text-align: center;
+
+}
+
+body{
+    background-image: url('pyramid-of-the-sun.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h2{
+    text-align: center;
+}
+
+p{
+    text-indent: 2em;
+}
+
+#AboutMe{
+    text-align: center;
+   padding-top: 100px;
+   font-size: 20px;
+  color: rgb(94, 223, 29);
+  border: 2px solid black;
+  border-radius: 20px;
+}
+#Projects{
+text-align: center;
+padding-top: 120px;
+font-size: 20px;
+color: rgb(94, 223, 29);
+ border: 2px solid black;
+ border-radius: 20px;
+}
+
+ul {
+  list-style-position: inside;
+  text-align: center;
+}
